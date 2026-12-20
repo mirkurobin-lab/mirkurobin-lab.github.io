@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Website-Check · Roger Bieri Hairstyling · Webstudio Mirku</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Sora:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFFEFB;--sky:#F8F5EE;--sun:#FFC81A;--sunsoft:#FFF0C4;--ink:#1F2328;--ink2:#4B525B;--green:#1E5E3F;--coral:#F97475;--line:#ECE7DC}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--sky);color:var(--ink);font:400 16px/1.55 "Albert Sans",system-ui,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px}
+.logo{display:flex;align-items:center;gap:10px;font:800 15px/1 Sora,sans-serif}
+.jr{width:38px;height:38px;border-radius:10px;background:var(--ink);color:var(--sun);display:grid;place-items:center;font:800 13px/1 Sora}
+.date{font-size:13px;color:var(--ink2)}
+.card{background:var(--paper);border:2px solid var(--ink);border-radius:18px;box-shadow:0 5px 0 var(--ink);padding:22px;margin:0 0 22px}
+.kick{display:flex;align-items:center;gap:8px;font:700 12px/1 "Albert Sans";letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);margin-bottom:10px}
+.kick:before{content:"";width:22px;height:4px;border-radius:2px;background:var(--sun)}
+h1{font:800 clamp(26px,6vw,36px)/1.12 Sora,sans-serif;margin:0 0 8px}
+h1 em,h2 em{font-style:normal;color:var(--green)}
+h2{font:800 22px/1.2 Sora,sans-serif;margin:0 0 14px}
+.sub{color:var(--ink2);margin:0}
+.score{display:grid;grid-template-columns:132px 1fr;gap:20px;align-items:center}
+.ring{width:132px;height:132px;border-radius:50%;background:conic-gradient(var(--sun) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center}
+.ring b{width:104px;height:104px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font:800 34px/1 Sora}
+.ring b small{display:block;font:600 12px/1 "Albert Sans";color:var(--ink2);margin-top:4px;text-align:center}
+.bars{display:grid;gap:9px}
+.bar{display:grid;grid-template-columns:118px 1fr 44px;gap:10px;align-items:center;font-size:14px}
+.bar i{height:10px;border-radius:6px;background:var(--line);overflow:hidden;display:block}
+.bar i:after{content:"";display:block;height:100%;width:calc(var(--v)*1%);background:var(--g,var(--green));border-radius:6px}
+.bar span:last-child{text-align:right;font-weight:700}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.phone{border:2px solid var(--ink);border-radius:22px;box-shadow:0 4px 0 var(--ink);overflow:hidden;background:#000;position:relative}
+.phone img{display:block;width:100%;height:auto}
+.tag{position:absolute;left:8px;top:8px;background:var(--paper);border:2px solid var(--ink);border-radius:999px;padding:3px 10px;font:700 12px/1.3 "Albert Sans"}
+.tag.neu{background:var(--sun)}
+.cap{font-size:13px;color:var(--ink2);margin-top:8px}
+ul.list{list-style:none;margin:0;padding:0;display:grid;gap:0}
+ul.list li{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:12px 0;border-top:1px solid var(--line)}
+ul.list li:first-child{border-top:0}
+.ic{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;margin-top:1px}
+.ok .ic{background:#DDF0E5}.bad .ic{background:#FFE1E1}.mid .ic{background:var(--sunsoft)}
+.ic svg{width:14px;height:14px}
+li b{display:block;font-weight:700}
+li span{color:var(--ink2);font-size:14.5px}
+.top3{counter-reset:n;display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.top3 li{counter-increment:n;display:grid;grid-template-columns:38px 1fr;gap:12px;align-items:start}
+.top3 li:before{content:counter(n);width:38px;height:38px;border-radius:10px;background:var(--sun);border:2px solid var(--ink);display:grid;place-items:center;font:800 17px/1 Sora}
+.cta{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cta h2{color:#fff}.cta h2 em{color:var(--sun)}
+.cta p{color:#D9DCE0}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:var(--ink);border:2px solid var(--ink);border-radius:12px;box-shadow:0 4px 0 #000;padding:13px 20px;font:800 15px/1 Sora;text-decoration:none;margin:8px 10px 0 0}
+.btn.ghost{background:transparent;color:#fff;border-color:#fff;box-shadow:none}
+.note{font-size:12.5px;color:var(--ink2);text-align:center;margin-top:18px}
+.muster{background:var(--sunsoft);border:2px dashed var(--ink);border-radius:12px;padding:10px 14px;font-size:13.5px;margin-bottom:18px}
+@media(max-width:520px){.score{grid-template-columns:1fr;justify-items:center;text-align:center}.bar{grid-template-columns:100px 1fr 40px;text-align:left}.bars{width:100%}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="muster"><b>Beispielbericht (intern):</b> So sähe der Gratis-Website-Check aus, den ein Betrieb nach dem Eintragen per E-Mail bekommt. Alle Werte sind echte Messungen der heutigen Website (gemessen 20.12.2026).</div>
+
+  <div class="top">
+    <div class="logo"><div class="jr">J&amp;R</div>Webstudio Mirku</div>
+    <div class="date">Website-Check · 20.12.2026</div>
+  </div>
+
+  <section class="card">
+    <div class="kick">Ihr Gratis-Website-Check</div>
+    <h1>Roger Bieri Hairstyling, <em>Wil SG</em></h1>
+    <p class="sub">Geprüft: rogerbieri.ch auf einem Handy (390 px), wie es Ihre Kundschaft sieht.</p>
+  </section>
+
+  <section class="card">
+    <div class="score">
+      <div class="ring" style="--p:55"><b>55<small>von 100</small></b></div>
+      <div class="bars">
+        <div class="bar" style="--v:90"><span>Technik</span><i></i><span>90</span></div>
+        <div class="bar" style="--v:100"><span>Tempo</span><i></i><span>100</span></div>
+        <div class="bar" style="--v:30;--g:var(--coral)"><span>Kontakt</span><i></i><span>30</span></div>
+        <div class="bar" style="--v:25;--g:var(--coral)"><span>Infos fürs Handy</span><i></i><span>25</span></div>
+        <div class="bar" style="--v:50;--g:var(--sun)"><span>Vertrauen</span><i></i><span>50</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Was Ihre Kundschaft <em>als Erstes sieht</em></h2>
+    <div class="shots">
+      <div><div class="phone"><img src="alt.jpg" alt="Heutige Startseite auf dem Handy" width="390" height="844"><span class="tag">Heute</span></div>
+        <div class="cap">Erster Bildschirm heute: kein Telefon-Knopf, keine Öffnungszeiten, keine Preise.</div></div>
+      <div><div class="phone"><img src="neu.jpg" alt="Gratis-Entwurf auf dem Handy" width="390" height="844"><span class="tag neu">Gratis-Entwurf</span></div>
+        <div class="cap">So könnte es aussehen: offen/zu, Bewertung, Anrufen mit einem Tipp.</div></div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Die Befunde</h2>
+    <ul class="list">
+      <li class="bad"><div class="ic"><svg viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8" stroke="#C93C3C" stroke-width="2.2" stroke-linecap="round"/></svg></div><div><b>Telefonnummer nicht antippbar</b><span>Wer Sie auf dem Handy anrufen will, muss die Nummer abtippen. Bei einem Betrieb, der Termine nur am Telefon vergibt, kostet das Anrufe.</span></div></li>
+      <li class="bad"><div class="ic"><svg viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8" stroke="#C93C3C" stroke-width="2.2" stroke-linecap="round"/></svg></div><div><b>Öffnungszeiten nicht auf der Startseite</b><span>Und auf zwei Unterseiten stehen für Dienstag verschiedene Zeiten (19.00 und 20.00 Uhr).</span></div></li>
+      <li class="bad"><div class="ic"><svg viewBox="0 0 14 14"><path d="M3 3l8 8M11 3l-8 8" stroke="#C93C3C" stroke-width="2.2" stroke-linecap="round"/></svg></div><div><b>Keine Preise sichtbar</b><span>Preise gehören zu den meistgesuchten Angaben. Fehlen sie, fragt man woanders.</span></div></li>
+      <li class="mid"><div class="ic"><svg viewBox="0 0 14 14"><path d="M7 3v5M7 10.5v.5" stroke="#8A6A00" stroke-width="2.2" stroke-linecap="round"/></svg></div><div><b>Ihre guten Bewertungen fehlen</b><span>Google zeigt 4,6 Sterne aus 49 Rezensionen. Auf der Website sieht man davon nichts.</span></div></li>
+      <li class="mid"><div class="ic"><svg viewBox="0 0 14 14"><path d="M7 3v5M7 10.5v.5" stroke="#8A6A00" stroke-width="2.2" stroke-linecap="round"/></svg></div><div><b>Wirkt nicht aktuell</b><span>Copyright 2023 und Tippfehler auf der Startseite («Wilkommen», «entfallten»).</span></div></li>
+      <li class="ok"><div class="ic"><svg viewBox="0 0 14 14"><path d="M3 7.5l2.6 2.6L11 4.5" fill="none" stroke="#1E5E3F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>Lädt schnell (0,7 Sekunden)</b><span>Sehr gut, hier gibt es nichts zu tun.</span></div></li>
+      <li class="ok"><div class="ic"><svg viewBox="0 0 14 14"><path d="M3 7.5l2.6 2.6L11 4.5" fill="none" stroke="#1E5E3F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div><b>Sicher verschlüsselt (https) und fürs Handy angepasst</b><span>Die Seite passt sich der Bildschirmbreite an, ohne seitliches Scrollen.</span></div></li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Die 3 wichtigsten <em>Verbesserungen</em></h2>
+    <ol class="top3">
+      <li><div><b>Anruf-Knopf ganz oben</b><span style="color:var(--ink2)"> Ein Tipp, und das Telefon klingelt bei Ihnen.</span></div></li>
+      <li><div><b>Öffnungszeiten auf die Startseite, einheitlich</b><span style="color:var(--ink2)"> Mit «heute offen bis …», damit niemand vor verschlossener Tür steht.</span></div></li>
+      <li><div><b>Preise und Bewertungen zeigen</b><span style="color:var(--ink2)"> Ihre 4,6 Sterne sind Ihr bestes Verkaufsargument.</span></div></li>
+    </ol>
+  </section>
+
+  <section class="card cta">
+    <div class="kick" style="color:#D9DCE0">Nächster Schritt</div>
+    <h2>Ihr Entwurf ist <em>schon fertig</em>.</h2>
+    <p>Wir haben gezeigt, wie Ihre Website aussehen könnte. Schauen Sie ihn sich auf dem Handy an. Gefällt er Ihnen, machen wir ihn fertig, ab CHF 900. Gefällt er nicht, schulden Sie uns nichts.</p>
+    <a class="btn" href="https://mirkurobin-lab.github.io/roger-bieri/">Entwurf ansehen</a>
+    <a class="btn ghost" href="https://webstudio-mirku.ch">Webstudio Mirku</a>
+  </section>
+
+  <p class="note">Julia &amp; Robin Mirku · Webstudio Mirku · Ostschweiz · Sie erhalten diesen Bericht, weil Sie ihn angefordert haben.</p>
+</div>
+</body>
+</html>
